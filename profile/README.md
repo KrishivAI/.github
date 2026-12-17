@@ -15,7 +15,7 @@
 </p>
 
 Krishiv is two open-source projects that work together: an engine that runs the PySpark and Spark SQL you already
-write without the JVM, and a self-hosted lakehouse platform built around it.
+write for Apache Spark™, without the JVM, and a self-hosted lakehouse platform built around it.
 
 <table>
 <tr>
@@ -23,13 +23,13 @@ write without the JVM, and a self-hosted lakehouse platform built around it.
 
 ### [Krishiv Engine](https://github.com/KrishivAI/krishiv-engine)
 
-**Spark in Rust, no JVM.** Run your existing PySpark and Spark SQL on a vectorized, Arrow-native engine: in your own
-process, or as a server that any Spark Connect client can reach. One engine for batch, streaming and always-fresh
-views.
+**Spark in Rust, no JVM.** Run your existing PySpark and Spark SQL on a vectorized, Apache Arrow-native engine: in your
+own process, or as a server that any Spark Connect client can reach. Batch today; streaming and always-fresh views are
+planned.
 
 - `pip install krishiv`, or `cargo add krishiv`
 - Apache-2.0 &middot; latest release [v0.3.2](https://github.com/KrishivAI/krishiv-engine/releases/latest)
-- Measured against Spark and other engines on [krishiv.ai/benchmarks](https://krishiv.ai/benchmarks)
+- Benchmarks, with the method, on [krishiv.ai/benchmarks](https://krishiv.ai/benchmarks)
 
 ⭐ [**Star the engine**](https://github.com/KrishivAI/krishiv-engine)
 
